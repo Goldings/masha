@@ -15,8 +15,8 @@ window.MASHA_GIFT_CONFIG = {
       cover: "assets/cover_cat.jpg",
       src: "media/masha_clean.mp3",
       downloadName: "С Новым годом, Маша-Маша (Культурная версия).mp3",
-      durationHint: "2:57",
-      ready: false,
+      durationHint: "2:45",
+      ready: true,
       enabled: true
     },
     {
@@ -28,7 +28,7 @@ window.MASHA_GIFT_CONFIG = {
       src: "media/masha_full.mp3",
       downloadName: "С Новым годом, Маша-Маша (Полная версия 18+).mp3",
       durationHint: "2:58",
-      ready: false,
+      ready: true,
       enabled: true
     }
   ],
@@ -42,7 +42,7 @@ window.MASHA_GIFT_CONFIG = {
       poster: "assets/video_poster_1.jpg",
       src: "media/masha_video_clean.mp4",
       downloadName: "С Новым годом, Маша-Маша (Культурная версия).mp4",
-      ready: false,
+      ready: true,
       enabled: true
     },
     {
@@ -53,7 +53,7 @@ window.MASHA_GIFT_CONFIG = {
       poster: "assets/video_poster_2.jpg",
       src: "media/masha_video_full.mp4",
       downloadName: "С Новым годом, Маша-Маша (Полная версия 18+).mp4",
-      ready: false,
+      ready: true,
       enabled: true
     }
   ]
