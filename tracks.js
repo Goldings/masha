@@ -8,26 +8,26 @@
 window.MASHA_GIFT_CONFIG = {
   tracks: [
     {
-      id: "track-full",
+      id: "track-clean",
       title: "С Новым годом, Маша-Маша",
-      subtitle: "Полная оригинальная версия",
-      badge: "18+",
+      subtitle: "Версия для новогоднего застолья",
+      badge: "Культурная",
       cover: "assets/cover_cat.jpg",
-      src: "media/masha_full.mp3",
-      downloadName: "С Новым годом, Маша-Маша (Полная версия).mp3",
-      durationHint: "2:58",
+      src: "media/masha_clean.mp3",
+      downloadName: "С Новым годом, Маша-Маша (Культурная версия).mp3",
+      durationHint: "2:57",
       ready: false,
       enabled: true
     },
     {
-      id: "track-clean",
+      id: "track-full",
       title: "С Новым годом, Маша-Маша",
-      subtitle: "Версия для семейного застолья",
-      badge: "Без мата",
+      subtitle: "Полная версия без купюр",
+      badge: "18+",
       cover: "assets/cover_tree.jpg",
-      src: "media/masha_clean.mp3",
-      downloadName: "С Новым годом, Маша-Маша (Версия с цензурой).mp3",
-      durationHint: "2:57",
+      src: "media/masha_full.mp3",
+      downloadName: "С Новым годом, Маша-Маша (Полная версия 18+).mp3",
+      durationHint: "2:58",
       ready: false,
       enabled: true
     }
