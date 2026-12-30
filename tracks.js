@@ -35,24 +35,24 @@ window.MASHA_GIFT_CONFIG = {
 
   videos: [
     {
-      id: "video-main",
-      title: "Новогодний клип от Деда Мороза",
-      subtitle: "Включай со звуком и улыбайся!",
-      badge: "Видео 1",
+      id: "video-clean",
+      title: "С Новым годом, Маша-Маша",
+      subtitle: "Версия для новогоднего застолья",
+      badge: "Культурная",
       poster: "assets/video_poster_1.jpg",
-      src: "media/masha_video_1.mp4",
-      downloadName: "С Новым годом, Маша — Клип.mp4",
+      src: "media/masha_video_clean.mp4",
+      downloadName: "С Новым годом, Маша-Маша (Культурная версия).mp4",
       ready: false,
       enabled: true
     },
     {
-      id: "video-bonus",
-      title: "Бонусное новогоднее видео",
-      subtitle: "Ещё один праздничный сюрприз",
-      badge: "Видео 2",
+      id: "video-full",
+      title: "С Новым годом, Маша-Маша",
+      subtitle: "Полная версия без купюр",
+      badge: "18+",
       poster: "assets/video_poster_2.jpg",
-      src: "media/masha_video_2.mp4",
-      downloadName: "С Новым годом, Маша — Бонус.mp4",
+      src: "media/masha_video_full.mp4",
+      downloadName: "С Новым годом, Маша-Маша (Полная версия 18+).mp4",
       ready: false,
       enabled: true
     }

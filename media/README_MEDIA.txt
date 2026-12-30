@@ -1,10 +1,10 @@
 Сюда складываются готовые песни и видео для страницы https://goldings.github.io/masha/
 
 Рекомендуемые имена файлов (можно поменять в файле ../tracks.js):
-  1. masha_full.mp3      — Песня 1 (Полная версия)
-  2. masha_clean.mp3     — Песня 2 (Версия с цензурой)
-  3. masha_video_1.mp4   — Основное новогоднее видео
-  4. masha_video_2.mp4   — Второе видео (опционально; если не нужно — поставь enabled: false в tracks.js)
+  1. masha_clean.mp3        — Песня 1 (Культурная версия)
+  2. masha_full.mp3         — Песня 2 (Полная версия 18+)
+  3. masha_video_clean.mp4  — Видео 1 (Культурная версия)
+  4. masha_video_full.mp4   — Видео 2 (Полная версия 18+; если не нужно — поставь enabled: false в tracks.js)
 
 После добавления файлов:
   1. Открой ../tracks.js и поменяй у нужных пунктов ready: false -> ready: true

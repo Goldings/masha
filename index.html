@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
   <meta name="theme-color" content="#140d11" />
-  <title>Машуля, с Новым годом! ✨</title>
+  <title>Мария, с Новым годом! ✨</title>
   <link rel="icon" type="image/jpeg" href="assets/cover_cat.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -504,24 +504,7 @@
       font-size: 19px;
       font-style: italic;
       color: var(--text-muted);
-      margin-bottom: 12px;
       line-height: 1.4;
-    }
-
-    .footer-sign {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: 'Marck Script', Georgia, cursive;
-      font-size: 34px;
-      color: var(--gold-light);
-    }
-
-    .footer-heart {
-      width: 22px;
-      height: 22px;
-      fill: #d63348;
-      transform: translateY(-1px);
     }
 
     @media (max-width: 390px) {
@@ -542,9 +525,9 @@
         <span>Сюрприз от Деда Мороза</span>
         <span>✦</span>
       </div>
-      <h1 class="hero-title">Машуля,<br />с Новым годом!</h1>
+      <h1 class="hero-title">Мария,<br />с Новым годом!</h1>
       <p class="hero-subtitle">
-        Включай звук погромче — здесь твои персональные новогодние песни и&nbsp;видео. Всё можно слушать, смотреть и&nbsp;сохранить себе на&nbsp;память!
+        Включай звук погромче — здесь новогодние песни и&nbsp;видео специально для тебя! Всё можно слушать, смотреть и&nbsp;сохранить себе на&nbsp;память!
       </p>
 
       <div class="hero-photo-frame">
@@ -587,12 +570,6 @@
       <p class="footer-quote">
         Пусть этот год будет таким же ярким, живым и&nbsp;счастливым, как новогодний салют!
       </p>
-      <div class="footer-sign">
-        <span>Егор</span>
-        <svg class="footer-heart" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
-        </svg>
-      </div>
     </footer>
   </main>
 
@@ -787,6 +764,7 @@
       enabledVideos.forEach((vid) => {
         const card = document.createElement("article");
         card.className = "media-card";
+        const badgeClass = vid.badge === "18+" ? "badge" : "badge badge-gold";
 
         if (!vid.ready) {
           card.innerHTML = `
@@ -799,7 +777,7 @@
             </div>
             <div class="video-meta-head">
               <div class="track-title">${vid.title}</div>
-              <span class="badge badge-gold">${vid.badge || "Видео"}</span>
+              <span class="${badgeClass}">${vid.badge || "Видео"}</span>
             </div>
             <div class="track-subtitle">${vid.subtitle || ""}</div>
           `;
@@ -816,7 +794,7 @@
           </div>
           <div class="video-meta-head">
             <div class="track-title">${vid.title}</div>
-            <span class="badge badge-gold">${vid.badge || "Видео"}</span>
+            <span class="${badgeClass}">${vid.badge || "Видео"}</span>
           </div>
           <div class="track-subtitle">${vid.subtitle || ""}</div>
           <div class="card-actions">
